@@ -1,0 +1,113 @@
+// Albums for studio.html. Pick one from the "Album" menu on the page.
+// Local files (optional): tracks/<album>/<NN Title>.mp3. Each song plays its MP3 when the file is there, else streams from Suno.
+// Order = the order the songs were made (track 1 first). Side A = take 1, Side B = take 2.
+window.ALBUMS = {
+  "Whitegate Nights (Side A)": [
+    "01 Shararat Teahouse After Hours.mp3",
+    "02 Lanterns over Serpentking Square.mp3",
+    "03 Puppetmaster's Lullaby.mp3",
+    "04 Moonlight on Port Al Zahbi.mp3",
+    "05 Honey Pastries and Sea Breeze.mp3",
+    "06 Whitegate Rooftops.mp3",
+    "07 Two Puppets Asleep.mp3",
+    "08 Salt Wind from the Gugru Blue.mp3",
+    "09 Balcony of the Imperial Ward.mp3",
+    "10 Stars over the Walahra Temple.mp3",
+  ],
+  "Whitegate Nights (Side B)": [
+    "01 Shararat Teahouse After Hours.mp3",
+    "02 Lanterns over Serpentking Square.mp3",
+    "03 Puppetmaster's Lullaby.mp3",
+    "04 Moonlight on Port Al Zahbi.mp3",
+    "05 Honey Pastries and Sea Breeze.mp3",
+    "06 Whitegate Rooftops.mp3",
+    "07 Two Puppets Asleep.mp3",
+    "08 Salt Wind from the Gugru Blue.mp3",
+    "09 Balcony of the Imperial Ward.mp3",
+    "10 Stars over the Walahra Temple.mp3",
+  ],
+  "Al Zahbi Night Bazaar (Side A)": [
+    "01 Night Bazaar of Whitegate.mp3",
+    "02 Caravan from the Far East.mp3",
+    "03 Incense in the Walahra Temple.mp3",
+    "04 Tides beneath Port Ephramad.mp3",
+    "05 Bhaflau Thickets at Midnight.mp3",
+    "06 Mirage of the Empress.mp3",
+    "07 Lamplighters of Balrahn Way.mp3",
+    "08 Wind over Wajaom Woodlands.mp3",
+    "09 Silk Awnings in the Moonlight.mp3",
+    "10 Dawn Prayer over Al Zahbi.mp3",
+  ],
+  "Al Zahbi Night Bazaar (Side B)": [
+    "01 Night Bazaar of Whitegate.mp3",
+    "02 Caravan from the Far East.mp3",
+    "03 Incense in the Walahra Temple.mp3",
+    "04 Tides beneath Port Ephramad.mp3",
+    "05 Bhaflau Thickets at Midnight.mp3",
+    "06 Mirage of the Empress.mp3",
+    "07 Lamplighters of Balrahn Way.mp3",
+    "08 Wind over Wajaom Woodlands.mp3",
+    "09 Silk Awnings in the Moonlight.mp3",
+    "10 Dawn Prayer over Al Zahbi.mp3",
+  ],
+};
+
+// Suno song ids in album order (private songs; the studio streams them through suno.com/embed/<id>). sec = length.
+window.SUNO = {
+  "Whitegate Nights (Side A)": [
+    { title: "Shararat Teahouse After Hours", id: "a698fbc6-734f-4ffe-91fb-f1a168a9b97d", sec: 139 },
+    { title: "Lanterns over Serpentking Square", id: "c3519f98-38a3-45f7-8fd1-792a45ae8807", sec: 193 },
+    { title: "Puppetmaster's Lullaby", id: "a7942d78-612f-4455-8890-91f36a1ab935", sec: 162 },
+    { title: "Moonlight on Port Al Zahbi", id: "944e9764-0249-44d6-b7d3-0ab8fe6d4589", sec: 188 },
+    { title: "Honey Pastries and Sea Breeze", id: "520442d7-2f25-4f0b-b5cd-c401900b7b50", sec: 82 },
+    { title: "Whitegate Rooftops", id: "b5b9c44f-dbb8-4591-a0a2-b578a2f436f0", sec: 198 },
+    { title: "Two Puppets Asleep", id: "3fe772a6-610e-4853-8aa1-2598e434bc7c", sec: 167 },
+    { title: "Salt Wind from the Gugru Blue", id: "d7ef0dc7-d231-4b3d-ae7c-7f1590025d26", sec: 208 },
+    { title: "Balcony of the Imperial Ward", id: "671f88e2-4cb0-4746-9acb-91346460a343", sec: 192 },
+    { title: "Stars over the Walahra Temple", id: "dd12e0f8-312b-403e-93d8-1e9e425f040d", sec: 172 },
+  ],
+  "Whitegate Nights (Side B)": [
+    { title: "Shararat Teahouse After Hours", id: "ee030dba-347b-4128-b996-607fcc17f407", sec: 123 },
+    { title: "Lanterns over Serpentking Square", id: "d74af4d1-63ce-424a-9574-f80edb4bb1b7", sec: 193 },
+    { title: "Puppetmaster's Lullaby", id: "e347205a-8f43-4704-8681-e8fb3ba1e156", sec: 106 },
+    { title: "Moonlight on Port Al Zahbi", id: "6b5fc5d8-dce8-423f-8deb-f7f5736f63b3", sec: 187 },
+    { title: "Honey Pastries and Sea Breeze", id: "9059bd96-6914-45c0-aca7-821a37997bcf", sec: 81 },
+    { title: "Whitegate Rooftops", id: "064cb2ed-85b7-4eb1-b276-f3980e78bac4", sec: 196 },
+    { title: "Two Puppets Asleep", id: "52d5ba41-f11f-46b7-b475-494a89bad441", sec: 184 },
+    { title: "Salt Wind from the Gugru Blue", id: "838c5db4-58e9-4788-8ee7-5c45af010b08", sec: 193 },
+    { title: "Balcony of the Imperial Ward", id: "2232c724-7225-446f-b498-fa9d98337a7a", sec: 198 },
+    { title: "Stars over the Walahra Temple", id: "d7a1afe7-7976-4c19-9a13-853999702d8d", sec: 225 },
+  ],
+  "Al Zahbi Night Bazaar (Side A)": [
+    { title: "Night Bazaar of Whitegate", id: "5791d7a6-9dd4-4b20-8073-bbdc8ea1bc0b", sec: 198 },
+    { title: "Caravan from the Far East", id: "4c60d177-a969-4dd6-b853-de4b29f30359", sec: 228 },
+    { title: "Incense in the Walahra Temple", id: "2bd00f37-e868-4a0d-8708-a388536c17f8", sec: 200 },
+    { title: "Tides beneath Port Ephramad", id: "1f5ada20-5ba6-4484-9fc2-a7740454c808", sec: 218 },
+    { title: "Bhaflau Thickets at Midnight", id: "d8b3dd1b-b841-496d-a494-f103c042cae0", sec: 223 },
+    { title: "Mirage of the Empress", id: "3a56f6c0-eb82-4810-8687-3ea35fb7874f", sec: 218 },
+    { title: "Lamplighters of Balrahn Way", id: "4fc96b3a-1c1f-4d75-94ae-77a88a10dbef", sec: 197 },
+    { title: "Wind over Wajaom Woodlands", id: "93df5034-e6c6-4b44-b768-7711c94f7909", sec: 214 },
+    { title: "Silk Awnings in the Moonlight", id: "e0dc6e56-e930-4502-966f-1ff31f755f01", sec: 208 },
+    { title: "Dawn Prayer over Al Zahbi", id: "2cf4e1f7-7b2f-4cb1-8f4d-7bbe531752b4", sec: 189 },
+  ],
+  "Al Zahbi Night Bazaar (Side B)": [
+    { title: "Night Bazaar of Whitegate", id: "655b5f2b-3582-4cea-9f0e-a3e88c9d004e", sec: 233 },
+    { title: "Caravan from the Far East", id: "1c14d2f9-cd86-444e-acd1-e567671cf5f5", sec: 215 },
+    { title: "Incense in the Walahra Temple", id: "209a6f0b-d9b9-4299-85c5-3df55021d706", sec: 200 },
+    { title: "Tides beneath Port Ephramad", id: "beed8186-7d58-4899-8223-e22573691427", sec: 235 },
+    { title: "Bhaflau Thickets at Midnight", id: "a542ff78-9779-4437-a9c2-6ba5c2d7fd8c", sec: 207 },
+    { title: "Mirage of the Empress", id: "eeaeef97-8024-45d6-9ea1-b214700361d0", sec: 248 },
+    { title: "Lamplighters of Balrahn Way", id: "f0786433-5880-48f5-b288-454fc2bc3cad", sec: 188 },
+    { title: "Wind over Wajaom Woodlands", id: "cab21e62-9a54-42ec-a8e4-d20cfe804635", sec: 210 },
+    { title: "Silk Awnings in the Moonlight", id: "c7594a19-a5be-4a58-a01c-9c2cbb0b3ab8", sec: 195 },
+    { title: "Dawn Prayer over Al Zahbi", id: "e9f89e82-b2de-417f-b800-de0d6ffee269", sec: 185 },
+  ],
+};
+
+// Private Suno playlists for each album ("Album on Suno" link). Playlist ids (suno.com/playlist/<id>); Suno lists them newest-first.
+window.SUNO_PLAYLISTS = {
+  "Whitegate Nights (Side A)": "a25592de-11e8-47cb-9270-5987f0720289",
+  "Whitegate Nights (Side B)": "7d82f550-218d-4c82-9c7b-e6c7b38da112",
+  "Al Zahbi Night Bazaar (Side A)": "95822be1-55c6-44d3-9502-0f75efe4b74b",
+  "Al Zahbi Night Bazaar (Side B)": "8382f5cb-e1ed-45ca-96b7-ba3f3ccd5cd1",
+};
