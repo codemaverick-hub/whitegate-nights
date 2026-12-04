@@ -12,7 +12,7 @@ window.SKINS = {
   default: { name: "Aphmau", era: "present" },
   naja: {
     name: "Naja Salaheem", era: "present", aliases: ["alt"],
-    still: "art/naja-balcony.jpg",
+    still: "art/naja-balcony-v2.jpg",
     clips: [],
     fx: {
       match: /naja-balcony/i,
@@ -25,6 +25,51 @@ window.SKINS = {
           { t: "glow",  x: .685, y: .195, s: .6, a: .45 },  // balcony lantern
           { t: "glow",  x: .961, y: .150, s: .6, a: .45 },  // lantern, right edge
           { t: "glow",  x: .906, y: .093, s: .5, a: .3 },   // moon
+        ],
+        rain: [],
+      },
+      settings: { dust: 30, embers: 8, snow: 0 },
+      metal: { settings: { dust: 40, embers: 16 }, glow: 1.25 },
+    },
+  },
+  ovjang: {
+    name: "Ovjang", era: "present",
+    still: "art/ovjang-balcony.jpg",
+    clips: [],
+    fx: {
+      match: /ovjang-balcony/i,
+      aspect: 1671 / 941,
+      fx: {
+        emit: [
+          { t: "steam", x: .481, y: .280, s: .5, a: .7 },   // tea glass (the still has no steam motion)
+          { t: "glow",  x: .120, y: .100, s: .8, a: .5 },   // wall lantern, left
+          { t: "glow",  x: .453, y: .050, s: .8, a: .5 },   // ceiling lantern
+          { t: "glow",  x: .685, y: .110, s: .6, a: .45 },  // balcony lantern
+          { t: "glow",  x: .960, y: .100, s: .6, a: .45 },  // lantern, right edge
+          { t: "glow",  x: .245, y: .810, s: .5, a: .45 },  // glowing spellbook
+          { t: "glow",  x: .906, y: .055, s: .5, a: .3 },   // moon
+        ],
+        rain: [],
+      },
+      settings: { dust: 30, embers: 8, snow: 0 },
+      metal: { settings: { dust: 40, embers: 16 }, glow: 1.25 },
+    },
+  },
+  mihli: {
+    name: "Mihli Aliapoh", era: "present",
+    still: "art/mihli-balcony.jpg",
+    clips: [],
+    fx: {
+      match: /mihli-balcony/i,
+      aspect: 1671 / 941,
+      fx: {
+        emit: [
+          { t: "steam", x: .490, y: .195, s: .5, a: .7 },   // tea glass (the still has no steam motion)
+          { t: "glow",  x: .120, y: .100, s: .8, a: .5 },   // wall lantern, left
+          { t: "glow",  x: .453, y: .050, s: .8, a: .5 },   // ceiling lantern
+          { t: "glow",  x: .685, y: .110, s: .6, a: .45 },  // balcony lantern
+          { t: "glow",  x: .960, y: .100, s: .6, a: .45 },  // lantern, right edge
+          { t: "glow",  x: .906, y: .055, s: .5, a: .3 },   // moon
         ],
         rain: [],
       },
