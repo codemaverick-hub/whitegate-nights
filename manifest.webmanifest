@@ -1,0 +1,18 @@
+{
+ "name": "Whitegate Nights",
+ "short_name": "Whitegate Nights",
+ "start_url": "./",
+ "scope": "./",
+ "display": "fullscreen",
+ "orientation": "any",
+ "background_color": "#0a0d1a",
+ "theme_color": "#0a0d1a",
+ "icons": [
+  {
+   "src": "art/naja-balcony.jpg",
+   "sizes": "512x512",
+   "type": "image/jpeg",
+   "purpose": "any"
+  }
+ ]
+}
